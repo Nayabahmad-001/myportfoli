@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UI / UX Design — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Source+Code+Pro:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style_learn_3.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">UX</div>
+        <div>
+          <h1>UI / UX Design</h1>
+          <p>Figma • User Experience • Modern Aesthetics</p>
+        </div>
+      </div>
+      <nav>
+        <a class="btn" href="#projects">Projects</a>
+        <a class="btn" href="#tools">Tools</a>
+        <a class="btn btn-primary" href="#contact">Hire Me</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <div class="hero-top">
+        <div>
+          <div class="eyebrow">What I Design</div>
+          <h2 class="title">
+            Designing beautiful and intuitive user interfaces focused on seamless user experience and modern aesthetics.
+          </h2>
+          <p class="lead">
+            I use <b>Figma</b> and <b>Adobe XD</b> to create responsive, clean, and accessible designs that bring ideas to life.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Wireframing</h3>
+          <p>Building low-fidelity prototypes that map user journeys and validate flows before development.</p>
+        </div>
+        <div class="card">
+          <h3>Visual Design</h3>
+          <p>Crafting beautiful interfaces with color theory, typography, and layout balance for aesthetic harmony.</p>
+        </div>
+        <div class="card">
+          <h3>Interaction Design</h3>
+          <p>Creating smooth animations, transitions, and micro-interactions that enhance usability and delight users.</p>
+        </div>
+        <div class="card">
+          <h3>Usability Testing</h3>
+          <p>Testing design prototypes with users to ensure a frictionless, enjoyable experience across devices.</p>
+        </div>
+      </div>
+
+      <section style="margin-top:18px">
+        <h3 id="projects" style="margin:0 0 8px">Design Workflow</h3>
+        <div class="code-snip">
+# Typical UI/UX design process
+1️⃣ Research user needs and goals
+2️⃣ Create wireframes & prototypes in Figma
+3️⃣ Design visual elements and UI system
+4️⃣ Test usability and gather feedback
+5️⃣ Deliver design assets to developers
+        </div>
+      </section>
+    </main>
+
+    <aside>
+      <h3 style="margin-top:0;margin-bottom:8px">Skills & Tools</h3>
+      <div class="skill"><div class="name">Figma</div><div class="meter"><i style="width:95%"></i></div></div>
+      <div class="skill"><div class="name">Adobe XD</div><div class="meter"><i style="width:88%"></i></div></div>
+      <div class="skill"><div class="name">UI Prototyping</div><div class="meter"><i style="width:92%"></i></div></div>
+      <div class="skill"><div class="name">UX Research</div><div class="meter"><i style="width:85%"></i></div></div>
+
+      <a class="btn btn-primary" href="#contact" style="display:block;text-align:center;margin-top:12px;">Contact</a>
+      <p style="margin:10px 0 0;color:var(--muted);font-size:13px">Creating experiences users love ❤️</p>
+    </aside>
+
+    <footer>
+      © <span id="year"></span> UI / UX Design — Clean, modern, and human-centered design.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').innerText = new Date().getFullYear();
+  </script>
+</body>
+</html>

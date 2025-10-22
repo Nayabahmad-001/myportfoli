@@ -1,0 +1,216 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+:root {
+  --bg1: #0a0f1f;
+  --accent1: #6d28d9;
+  --accent2: #06b6d4;
+  --text: #f8fafc;
+  --muted: #94a3b8;
+  --glass: rgba(255, 255, 255, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at 20% 20%, #0f172a, #020617);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.background {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(109,40,217,0.15), rgba(6,182,212,0.15));
+  backdrop-filter: blur(10px);
+  z-index: 0;
+}
+
+.card {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  background: rgba(255,255,255,0.05);
+  padding: 60px 50px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(6,182,212,0.3);
+  max-width: 420px;
+  animation: fadeUp 1s ease forwards;
+}
+
+/* Envelope Icon Animation */
+.icon-box {
+  position: relative;
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 30px;
+}
+
+.envelope {
+  animation: float 2.5s ease-in-out infinite;
+}
+
+.checkmark {
+  position: absolute;
+  top: 55%;
+  left: 55%;
+  transform: translate(-50%, -50%) scale(0);
+  color: #22c55e;
+  font-size: 34px;
+  font-weight: bold;
+  opacity: 0;
+  animation: popIn 1s ease 1.5s forwards;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+p {
+  font-size: 16px;
+  color: var(--muted);
+  margin-bottom: 35px;
+  line-height: 1.6;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.primary {
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  color: white;
+}
+
+.secondary {
+  border: 2px solid var(--accent2);
+  color: var(--accent2);
+  background: transparent;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(6,182,212,0.4);
+}
+
+/* Animations */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.5);
+  }
+  80% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.1);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+/* Floating glowing dots background */
+.background::before,
+.background::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(70px);
+  opacity: 0.5;
+}
+
+.background::before {
+  width: 250px;
+  height: 250px;
+  top: 15%;
+  left: 20%;
+  background: var(--accent1);
+  animation: move1 8s infinite alternate;
+}
+
+.background::after {
+  width: 300px;
+  height: 300px;
+  bottom: 10%;
+  right: 15%;
+  background: var(--accent2);
+  animation: move2 10s infinite alternate;
+}
+
+@keyframes move1 {
+  from { transform: translate(0, 0); }
+  to { transform: translate(50px, 40px); }
+}
+
+@keyframes move2 {
+  from { transform: translate(0, 0); }
+  to { transform: translate(-40px, -50px); }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .card {
+    padding: 40px 25px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  p {
+    font-size: 15px;
+  }
+
+  .buttons {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}

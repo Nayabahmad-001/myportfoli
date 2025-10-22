@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Blog - Nayab Ahmad</title>
+  <link rel="stylesheet" href="style_blog.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <canvas id="particles"></canvas>
+
+  <div class="intro-container">
+    <!-- Sidebar -->
+    <aside class="sidebar glass">
+      <h2 class="logo">Nayab</h2>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a class="active" href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Section -->
+    <main class="main-content">
+      <section class="blog-section glass">
+        <h1 class="glow-title">My Blog 📝</h1>
+        <p class="subheading">Thoughts, experiences, and tech insights from my journey 🚀</p>
+
+        <div class="blog-container">
+
+          <!-- Blog Card 1 -->
+          <div class="blog-card fade-in">
+            <img src="Ai_ml.jpg" alt="AI and Machine Learning">
+            <div class="blog-content">
+              <h2>The Future of AI & Machine Learning</h2>
+              <p>Artificial Intelligence is reshaping industries by enabling automation, smarter decision-making, and personalized experiences...</p>
+              <a href="read.html" class="read-me">Read Me →</a>
+            </div>
+          </div>
+
+          <!-- Blog Card 2 -->
+          <div class="blog-card fade-in delay1">
+            <img src="webdev.jpg" alt="Web Development Trends">
+            <div class="blog-content">
+              <h2>Modern Web Development Trends in 2025</h2>
+              <p>The web is evolving faster than ever — from AI-powered coding assistants to 3D interfaces and full-stack frameworks...</p>
+              <a href="read_1.html" class="read-me">Read Me →</a>
+            </div>
+          </div>
+
+          <!-- Blog Card 3 -->
+          <div class="blog-card fade-in delay2">
+            <img src="balance.jpg" alt="Life and Coding">
+            <div class="blog-content">
+              <h2>Balancing Code and Cravings: A Developer’s Life</h2>
+              <p>Between writing code and exploring new tech, I find joy in simple things — especially a plate of biryani...</p>
+              <a href="read_2.html" class="read-me">Read Me →</a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <h2 id="modal-title">Blog Details</h2>
+      <p id="modal-text"></p>
+      <button class="close-btn" id="close-btn">Close</button>
+    </div>
+  </div>
+
+  <script src="blog.js"></script>
+</body>
+</html>

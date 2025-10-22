@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - Nayab Ahmad</title>
+  <link rel="stylesheet" href="style_contact.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- Background Animation -->
+  <canvas id="particles"></canvas>
+
+  <div class="intro-container">
+    <!-- Sidebar -->
+    <aside class="sidebar glass">
+      <h2 class="logo">Nayab</h2>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a class="active" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <section class="contact-section glass fade-in">
+        <h1 class="glow-title">Let's Connect ✉️</h1>
+        <p class="subtitle">
+          Have a project in mind or just want to say hi? Drop a message below — I’d love to hear from you.
+        </p>
+
+        <form class="contact-form">
+          <div class="form-group">
+            <label for="clientname">Full Name</label>
+            <input type="text" id="clientname" name="clientname" placeholder="Enter your name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="clientemail">Email Address</label>
+            <input type="email" id="clientemail" name="clientemail" placeholder="Enter your email" required />
+          </div>
+
+          <div class="form-group">
+            <label for="clientphone">Phone Number</label>
+            <input type="tel" id="clientphone" name="clientphone" placeholder="Enter your phone number" required />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+          </div>
+
+          <div class="form-check">
+            <input type="checkbox" id="isclient" name="isclient" />
+            <label for="isclient">I want you to work on a project with me</label>
+          </div>
+
+          <a href="send.html" class="btn">Send Message</a>
+        </form>
+
+        <div class="contact-info">
+          <h3>Or reach me directly:</h3>
+          <p><strong>Email:</strong> nayab.ahmad7987@gmail.com</p>
+          <p><strong>Phone:</strong> +91 9708637428</p>
+          <p><strong>Location:</strong> Bihar, India</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="contact.js"></script>
+</body>
+</html>

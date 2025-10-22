@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Programming & Automation — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Source+Code+Pro:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style_learn_1.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">PA</div>
+        <div>
+          <h1>Programming & Automation</h1>
+          <p>Python automation • Backend logic • Clean, optimized solutions</p>
+        </div>
+      </div>
+      <nav>
+        <a class="btn" href="#projects">Projects</a>
+        <a class="btn" href="#services">Services</a>
+        <a class="btn btn-primary" href="#contact">Hire Me</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <div class="hero-top">
+        <div>
+          <div class="eyebrow">What I build</div>
+          <h2 class="title">
+            From Python automation to backend logic, I create efficient programs that solve real-world problems.
+          </h2>
+          <p class="lead">
+            I focus on readable, maintainable code and pragmatic automation that saves time and scales.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Python Automation</h3>
+          <p>Scripts and tools for ETL, web scraping, scheduled jobs, Excel/CSV automation, and CLI utilities.</p>
+        </div>
+        <div class="card">
+          <h3>Backend Systems</h3>
+          <p>REST APIs, microservices, authentication, and database design (Postgres, SQLite, Redis).</p>
+        </div>
+        <div class="card">
+          <h3>Testing & CI</h3>
+          <p>Unit + integration testing, CI pipelines, and deployment automation for robust releases.</p>
+        </div>
+        <div class="card">
+          <h3>Performance & Reliability</h3>
+          <p>Profiling, caching, and async solutions to make apps faster and more resilient under load.</p>
+        </div>
+      </div>
+
+      <section style="margin-top:18px">
+        <h3 id="projects" style="margin:0 0 8px">Selected snippet</h3>
+        <div class="code-snip">
+# Example: small Python automation to rename files by pattern
+for i, fname in enumerate(sorted(os.listdir('downloads'))):
+    if fname.endswith('.pdf'):
+        os.rename(os.path.join('downloads', fname), f"invoice_{i+1}.pdf")
+        </div>
+      </section>
+    </main>
+
+    <aside>
+      <h3 style="margin-top:0;margin-bottom:8px">Skills & Tools</h3>
+      <div class="skill"><div class="name">Python</div><div class="meter"><i style="width:94%"></i></div></div>
+      <div class="skill"><div class="name">APIs / REST</div><div class="meter"><i style="width:88%"></i></div></div>
+      <div class="skill"><div class="name">Databases</div><div class="meter"><i style="width:78%"></i></div></div>
+      <div class="skill"><div class="name">Automation / Scripting</div><div class="meter"><i style="width:92%"></i></div></div>
+
+      <a class="btn btn-primary" href="#contact" style="display:block;text-align:center;margin-top:12px;">Contact</a>
+      <p style="margin:10px 0 0;color:var(--muted);font-size:13px">Location: Remote · Open to freelance & full-time</p>
+    </aside>
+
+    <footer>
+      © <span id="year"></span> Programming & Automation — Clean, optimized code for real problems.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').innerText = new Date().getFullYear();
+  </script>
+</body>
+</html>

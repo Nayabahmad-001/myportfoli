@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Machine Learning — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Source+Code+Pro:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style_learrn_2.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">ML</div>
+        <div>
+          <h1>Machine Learning</h1>
+          <p>AI • Prediction • Data Analysis • Intelligent Automation</p>
+        </div>
+      </div>
+      <nav>
+        <a class="btn" href="#projects">Projects</a>
+        <a class="btn" href="#models">Models</a>
+        <a class="btn btn-primary" href="#contact">Hire Me</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <div class="hero-top">
+        <div>
+          <div class="eyebrow">What I Do</div>
+          <h2 class="title">
+            Passionate about AI & ML, I work on models for prediction, data analysis, and intelligent automation.
+          </h2>
+          <p class="lead">
+            Using Python and libraries like <b>scikit-learn</b>, <b>Pandas</b>, and <b>TensorFlow</b>, 
+            I build machine learning solutions that transform data into insights.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Supervised Learning</h3>
+          <p>Regression and classification models for forecasting, anomaly detection, and data-driven decision-making.</p>
+        </div>
+        <div class="card">
+          <h3>Unsupervised Learning</h3>
+          <p>Clustering and dimensionality reduction to uncover hidden patterns and simplify complex datasets.</p>
+        </div>
+        <div class="card">
+          <h3>Data Analysis</h3>
+          <p>Cleaning, feature engineering, and visualizing data using Pandas, NumPy, and Matplotlib.</p>
+        </div>
+        <div class="card">
+          <h3>Model Deployment</h3>
+          <p>Deploying ML models via Flask or FastAPI, enabling real-time predictions in web or backend systems.</p>
+        </div>
+      </div>
+
+      <section style="margin-top:18px">
+        <h3 id="projects" style="margin:0 0 8px">Sample Code</h3>
+        <div class="code-snip">
+# Example: Linear Regression for prediction
+from sklearn.linear_model import LinearRegression
+import pandas as pd
+
+data = pd.read_csv('sales.csv')
+X = data[['marketing_spend']]
+y = data['revenue']
+
+model = LinearRegression()
+model.fit(X, y)
+
+print('Prediction:', model.predict([[5000]]))
+        </div>
+      </section>
+    </main>
+
+    <aside>
+      <h3 style="margin-top:0;margin-bottom:8px">Skills & Tools</h3>
+      <div class="skill"><div class="name">Python</div><div class="meter"><i style="width:95%"></i></div></div>
+      <div class="skill"><div class="name">Scikit-learn</div><div class="meter"><i style="width:90%"></i></div></div>
+      <div class="skill"><div class="name">TensorFlow / Keras</div><div class="meter"><i style="width:82%"></i></div></div>
+      <div class="skill"><div class="name">Data Visualization</div><div class="meter"><i style="width:88%"></i></div></div>
+
+      <a class="btn btn-primary" href="#contact" style="display:block;text-align:center;margin-top:12px;">Contact</a>
+      <p style="margin:10px 0 0;color:var(--muted);font-size:13px">Available for ML projects & consulting</p>
+    </aside>
+
+    <footer>
+      © <span id="year"></span> Machine Learning — AI that learns, adapts, and improves.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').innerText = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services - Nayab Ahmad</title>
+  <link rel="stylesheet" href="style_services.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <canvas id="particles"></canvas>
+
+  <div class="intro-container">
+    <!-- Sidebar -->
+    <aside class="sidebar glass">
+      <h2 class="logo">Nayab</h2>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a class="active" href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Section -->
+    <main class="main-content">
+      <section class="services-section glass">
+        <h1 class="glow-title">My Services 💼</h1>
+        <p class="subheading">Here’s what I can do to help you bring your ideas to life.</p>
+
+        <div class="services-container">
+          <div class="service-card fade-in">
+            <div class="icon">💻</div>
+            <h2>Web Development</h2>
+            <p>
+              I build modern, responsive, and dynamic websites using the latest 
+              technologies like HTML, CSS, JavaScript, and frameworks like React.
+            </p>
+              <a href="learn.html" class="learn-more">Learn More →</a>
+          </div>
+
+          <div class="service-card fade-in delay1">
+            <div class="icon">⚙️</div>
+            <h2>Programming & Automation</h2>
+            <p>
+              From Python automation to backend logic, I create efficient programs 
+              that solve real-world problems with clean, optimized code.
+            </p>
+              <a href="learn_1.html" class="learn-more">Learn More →</a>
+          </div>
+
+          <div class="service-card fade-in delay2">
+            <div class="icon">🤖</div>
+            <h2>Machine Learning</h2>
+            <p>
+              Passionate about AI & ML, I work on models for prediction, 
+              data analysis, and intelligent automation using Python and libraries like sklearn.
+            </p>
+              <a href="learn_2.html" class="learn-more">Learn More →</a>
+          </div>
+
+          <div class="service-card fade-in delay3">
+            <div class="icon">🎨</div>
+            <h2>UI / UX Design</h2>
+            <p>
+              Designing beautiful and intuitive user interfaces using Figma, 
+              focusing on seamless user experience and clean modern aesthetics.
+            </p>
+              <a href="learn_3.html" class="learn-more">Learn More →</a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <h2 id="modal-title">Service Details</h2>
+      <p id="modal-text"></p>
+      <button class="close-btn" id="close-btn">Close</button>
+    </div>
+  </div>
+
+  <script src="services.js"></script>
+</body>
+</html>
